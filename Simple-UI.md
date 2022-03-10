@@ -7,11 +7,11 @@ Buttons can be applied to the screen by typing in `button <name-of-button> <text
 ### Color: 
 Standard colors
 
-### Y: Y 
-value of the UI you stated
+### Y: 
+Y value of the UI you stated
 
-### X: X 
-value of the UI you stated
+### X: 
+X value of the UI you stated
 
 ### Height:
 Height of the UI you stated. (Recommended Value: 1)
