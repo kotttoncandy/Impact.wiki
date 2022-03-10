@@ -1,5 +1,5 @@
 ### Text: 
-Text can be applied to the screen by typing in `label <name-of-text> <your-text>
+Text can be applied to the screen by typing in `label <name-of-text> <your-text>`
 
 ### Buttons: 
 Buttons can be applied to the screen by typing in `button <name-of-button> <text-you-want-on-button>`
