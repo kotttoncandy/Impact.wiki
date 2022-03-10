@@ -1,0 +1,1 @@
+If you have an issue or if you found a potential bug, please report it on the Issues section on this github repository. Thank You!
