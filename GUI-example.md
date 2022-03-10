@@ -10,3 +10,5 @@ For example, your name of your window could simply be "window".
 Make sure that your screen size seems something like this "500x500".
 
 For more information on how to add to the screen, visit TBD
+
+For a more complicated GUI, look at the example https://github.com/kotttoncandy/Impact/blob/main/hello-world-gui.impact
