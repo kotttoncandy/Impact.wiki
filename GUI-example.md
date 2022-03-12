@@ -1,4 +1,4 @@
-Creating a GUI using Impact!
+### Creating a GUI using Impact!
 
 **Step 1.** Make sure you register the GUI api by typing at the top of your file, `// GUI`
 
