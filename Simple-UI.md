@@ -16,4 +16,4 @@ X value of the UI you stated
 ### Height:
 Height of the UI you stated. (Recommended Value: 1)
 ### onpress:
-Will say whatever you input whenever the button you stated is pressed. (In front of onpress)
+Will say whatever you input whenever the button you stated is pressed. (In front of onpress) **(STILL IN PROGRESS, MIGHT NOT WORK AS INTENTED)**
